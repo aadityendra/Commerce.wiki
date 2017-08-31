@@ -1,0 +1,320 @@
+# Cisco Commerce Terminologies
+
+
+ 
+A
+
+ABT     Annuities Business Transformation  
+ACI	Application Centric Infrastructure  
+AM	Account Manager  
+API	Application Program Interface  
+AS	Advanced Services 
+AS-F	Advanced Services – Fixed – Services provided by Cisco for fixed duration/work.  Quick Reference 
+AS-S	Advanced Services – Subscription 
+ATO	Assemble to Order – Most of the times refer to as Major Item ordered  
+AWS 	Amazon Web Services 
+Auto Attach 
+ 
+B 
+BAVA	Baseline Application Vulnerability Assessment 
+B&P	Build and Price
+B2B	Business to Business
+B2C	Business to Consumer
+BGM	Bookings Gross Margin
+BE	Business Entity
+BI	Business Intelligence
+BID	Billing Identifier (Bill_To ID)
+BO 	Business Object
+BOM	Bill of Materials
+BRD	Business Requirement Document
+BTO	Build to Order
+BU 	Business Unit
+
+C
+CASPR	Cloud Application Service Provider Review
+CAST	Commerce Architecture & Solution Team
+CBN	Channels Booking Neutrality
+CCM	Commerce Change Management
+CCW 	Cisco Commerce Workspace
+CD	Continuous Delivery
+CE	Country Enablement
+CEC	Cisco Employee Connection
+CFP	Client Funded Project
+CIO	Chief Information Officer
+CMS	Cisco Managed Services
+COBC	Code of Business Conduct
+COE	Customer Owned Equipment
+Configuration, Config
+CPE ……………………………………………………………….... Customer and Partner Experience
+CPS	Customer and Partner Services
+CPQO ………………………………………………………………. Configure, Price, Quote, and Order
+CR	Change Request
+CS&S	Customer Strategy & Success
+CSCC 	Cisco Service Contract Center
+CSDM	Cisco Services Development Methodology
+CSR	Corporate Social Responsibility
+CSSM	Cisco Smart Software Manager
+CtB	Change the Business
+CTN	Cisco Travel Network
+CTP	Cisco Transformation Portfolio
+
+D
+DART	Diagnostics and Reporting Tool
+DAVA	Deep Application Vulnerability Assessment
+DB	Database
+DBS	Delivery Based Scheduling
+DC	Data Center
+Deals
+	Global Deal
+	Local Deal
+Distributor
+DITE	Distinguished IT Engineer
+DMR	Deal Management Reporting
+DNA	Digital Network Architecture
+DPP	Distribution Pricing Plus
+DPP	Data Protection & Privacy
+DR	Disaster Recovery
+DRED	Deal Registration End Date
+DRTM	Direct Route to Market
+DSS	Data Security Standard
+DSR	Daily Status Review
+
+E
+E2E	End to End
+EaaS	Entity as a Service
+ECCN	Export Control Classification Number
+ECN	Early in Career Network
+EDI	Electronic Data Interchange
+EDMS	Enterprise Discount Management Solution
+EDS 	Enterprise Data Services
+EDW	Enterprise Data Warehouse
+ELA	Enterprise Licensing Agreement
+ELT 	Executive Leadership Team
+EMEAR	Europe, Middle East, Africa, and Russia
+EOD	End of Day
+EoDB	Ease of Doing Business
+ERMO	Enterprise Release Management Organization
+ERO	Employee Resource Organization
+ERP	Enterprise Resource Planning
+ERT	Emergency Response Team
+ES	Eligibility Services
+Estimates
+
+
+F
+FA	Financial Analyst
+FCM	Flexible Consumption Model
+FES	Finance & Employee Services
+FRD	Future Release Defects
+FSD	Functional Specification Document
+FSI	Federal System Integrator 
+FSSD	Flexible Service Start Delay
+FTE	Full Time Employee
+FY	Fiscal Year
+
+G
+GATS	Global Architecture and Technology Services
+GBP	Global Business Process
+GBS	Global Business Services
+GDR	Guided Deal Registration
+GIS	Global Infrastructure Services
+GITS	Global IT Services
+GPN	Global Partner Network
+GRC	Global Risk Compliance
+GRC	Governance Risk and Controls
+GSE	Global Support Experience
+GSLO	Global Services Logistics Operations
+GSQS	Global Support and Quality Services
+GSS	Guided System Selling
+GTM	Go To Market
+GVMS	Global Vendor Management Services
+H
+HW	Hardware
+
+I
+I2C	Invoice to Cash
+IaaS	Infrastructure as a Service
+IC	Individual Contributor
+IoE	Internet of Everything
+IoT 	Internet of Things
+ISC……………………………………………………………………. Integrated Services Commerce (formerly part of ABT)
+ISO	International Organization for Standardization
+IT	Information Technology
+ITOM	IT Operating Model
+ITRM	IT Risk Management
+ITSCM	IT Service Continuity Management
+Install Site	It is the location where the customer wants services to be available 
+ 
+J
+JaCA	Job and Career Architecture
+
+K
+KPI	Key Performance Indicator
+
+L
+LAE	Lightweight Application Environment
+LAN	Local Area Network
+LAT	Language Acceptance Testing
+LOV	List of Values
+LPS	List Price Strategy
+LSS	Large Scale Services
+
+M
+MBR	Monthly Business Review
+MDM	My Deal Manager
+MDR	Monthly Deal Review
+MDS	Master Data Storage
+MID	Merchant ID
+MLB	Multi Line Bundle
+MOM	Minutes of Meeting
+MSA	Master Services Agreement
+MSP	Managed Service Provider
+MVP	Multi-Verification Process
+Major Line
+Minor Line
+
+N
+NBM	New Business Model
+NDA	Non-Disclosure Agreement
+NPI	New Product Introduction
+NSD	Non Standard Deal
+
+O
+OA	Offer Attribution
+OE	Order Entry
+OEM	Original Equipment Manufacturer
+OL	Outlook
+OM	Order Management
+OPL
+OPS	Operations, Processes, and Systems
+Order
+	Standalone Order – Orders directly created from order page 
+	Quote converted – Orders are converted from a quote (deal converted)
+	SaaS Order – Order where services are ordered as subscription, with recurring payments options 
+	On-prem – order where customer wants the software to be hosted on their location
+	Service Orders – Customer orders only services for already bought hardware
+	SOA Orders 
+OtB	Optimize the Business
+OTP	One Time Password
+
+P
+P1	Priority 1
+Partner
+	1-Tier
+	2-Tier
+P&LI	Professional & Leadership Incentive
+PBI	Problem Investigation
+PCI	Payment Card Industry
+PEG	Program Execution & Governance
+PID	Product Identification Number
+PLC	Project Lifecycle
+PM	Project/Program Manager
+PMO	Program Management Office
+PO	Purchase Order
+POC	Point of Contact / Proof of Concept
+POAB	Partners Operation Advisory Board
+POS	Point of Sale
+PR	Purchase Requisition
+PS	Partner Services
+PSA	Partner Security Architect
+PSS	Partner Self Service
+PSPM	Partner Services Project Manager
+PSDM	Partner Services Development Manager
+PWB	Pricing Workbench
+
+Q
+Q2O	Quote to Order
+QA	Quality Assurance
+QC	Quality Center
+QBR	Quarterly Business Review
+QTC	Quote to Cash
+Quote
+	Quick Quote
+
+R
+REST	Representational State Transfer
+RLC	Release Life Cycle
+Rnet	Rosetta Net
+RMA	Return Merchandise Authorization
+RNSD	Reusable Nonstandard Discount
+RtB	Run the Business
+RRR	Release Readiness Review
+RTM	Route to Market
+RTP	Research Triangle Park
+
+S
+SaaS 	Software as a Service
+SAFe	Scaled Agile Framework
+SAME	Sales Adopt Motions Enablement
+SAS	Software Application Support
+SBU	Strategic Business Unit
+SC	Supply Chain
+SCA	Sales Crediting Automation
+SCM	Supply Chain Management
+SCO	SOX Control Owner
+SCoRE 	Sales Control Rules Engine
+SDG	Sales Discount Guidance
+SET	Solution Enablement Team
+SFDC	Salesforce.com
+SKU	Stock Keeping Unit – Refer to as the Part Number to be ordered
+SLA	Service Level Agreement
+SLIM	Service Lifecycle Management Tool
+SMB	Small and Midsize Business
+SME	Subject Matter Expert
+SMT	Solution Management Team
+SOA	Services on Annuity
+SOC  	Security Operations Center
+SON	Self-Optimizing Network
+SOT	Software Operations Transformation
+SOW	Statement of Work
+SOX	Sarbanes-Oxley Act
+SP 	Service Provider
+SPA	Service Product Attribute
+SSO	Single Sign On
+SSoT	Single Source of Truth
+SW	Software
+Ship_To ID
+Ship_To Location
+
+
+T
+TS	Technical Services
+TAC	Technical Assistance Center
+
+U
+UAT	User Acceptance Testing
+UC	Unified Commerce
+UCE	Unified Commerce Experience
+UCS	Unified Computing System
+UDD
+UE	User Experience
+UI	User Interface
+UNSPSC	United Nations Standard Products and Services Code
+USM	Unified Security Metrics
+UX	User Experience
+
+V
+VOD	Video On Demand
+VPN	Virtual Private Network
+VSEM	Vision, Strategy, Execution, Metrics
+
+W
+WAN	Wide Area Network
+WCCS	World Class Customer Service
+WFH	Working From Home
+WLAN	Wireless Local Area Network
+WPR	Workplace Resources
+WWITMO 	WorldWide IT Manager Offsite
+
+X
+XaaS	Anything as a Service
+xRM	External Relationship Management
+
+Y
+
+Z
+
+
+Additional Resources:  https://cisco.jiveon.com/docs/57021
+
+
